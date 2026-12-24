@@ -1,0 +1,17 @@
+{
+  "name": "@eirote/pi-roam-weather",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "chord": {
+    "plugins": [
+      "."
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.10.0"
+  }
+}

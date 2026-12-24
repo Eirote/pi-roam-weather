@@ -1,0 +1,7 @@
+{
+  "name": "eirote.weather",
+  "version": "0.1.0",
+  "title": "Weather locations",
+  "description": "On-demand local forecasts from MET Norway for shared or private locations.",
+  "requires": ["pi.harness"]
+}
