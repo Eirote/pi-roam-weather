@@ -13,3 +13,7 @@ Local-time forecasts, not observations. Conditions, temperatures and winds are s
 Forecasts adapted from [MET Norway](https://api.met.no/weatherapi/locationforecast/2.0/documentation), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Converted to local dates, selected units and summaries.
 
 Node 26: `node --test test/*.test.mjs`. With the matching Pi Roam SDK available: `node --import @earendil-works/pi-roam/v1/testing/register --test test/*.integration.mjs`. Tests use simulated forecasts.
+
+## License
+
+Plugin code: [MIT](LICENSE), including v0.1.0. MET Norway forecast data remains subject to [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
